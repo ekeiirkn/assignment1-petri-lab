@@ -8,8 +8,7 @@ Petri Lab simulates a colony of microbes over eight ticks. Each microbe spends e
 
 ## 2. Compile and run
 
-Use JDK 17 or newer. Run these commands from the directory containing this README.
-
+Use JDK 17 or newer. 
 ```sh
 javac -d out src/*.java
 java -cp out Main
